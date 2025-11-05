@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>contact</title>
+</head>
+<body>
+	<script>
+	let contact1={
+		name:"adhithya",
+		phone:9540897234,
+		email:"adhi@gmail.com",
+
+
+      getinfo:function(){ 
+       	console.log("Name: " + this.name + ", Phone: " + this.phone + ", Email: " + this.email);
+
+
+       }
+
+
+	};
+	
+	
+
+	
+
+
+
+	let contact2={
+		name:"askar",
+		phone:"8173245778",
+		email:"askar@gmail.com",
+
+        getinfo:function(){ 
+       	console.log("Name: " + this.name + ", Phone: " + this.phone + ", Email: " + this.email);
+ 
+
+	}
+};
+
+
+
+   
+
+    function printcontactinfo(contact){
+    	contact.getinfo();
+    }
+     printcontactinfo(contact1);
+     printcontactinfo(contact2);
+     
+    
+
+
+</script>
+</body>
+</html>
